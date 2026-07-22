@@ -1,0 +1,10 @@
+open cmd
+wsl --install -d #ubuntu will install 
+password defaut:ubuntu
+
+pwd-->present workig directory(says the path we are in )
+uname --a -->version name
+whoiam-->username
+clear--> or ctlr+l clear the screen
+history--->every comd used
+mkdir--> create a folder (make directory)
